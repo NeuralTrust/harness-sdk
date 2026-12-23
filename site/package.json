@@ -82,7 +82,8 @@
     "vitest": "^4.1.6"
   },
   "overrides": {
-    "zod": "4.3.6"
+    "zod": "4.3.6",
+    "domutils": "4.1.0"
   },
   "prettier": {
     "semi": false,
